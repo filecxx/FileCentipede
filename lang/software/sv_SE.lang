@@ -498,6 +498,7 @@ invalid_offset=Ogiltig förskjutning
 user_visible=Synlig för användaren
 software_release=Skapa programutgåva
 no_proxy=Ingen proxy
+about_content_=Med File Centipede kan du hantera hämtningar och överföra filer. Programmet stöder HTTP, HTTPS, FTP och BitTorrent. I filbläddraren kan du hantera filer på fjärrservrar via SFTP eller WebDAV.
 no_completed_dialog=Visa ingen dialogruta när hämtningen är klar
 operation_confirm_input_=Skriv 123 i fältet för att bekräfta åtgärden.<br/>Om du anger något annat avbryts åtgärden.
 languages=Språk
