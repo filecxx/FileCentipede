@@ -10,7 +10,7 @@ Edits a file transfer task by updating only that task's settings.
 ---
 ### Message type: task_edit
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

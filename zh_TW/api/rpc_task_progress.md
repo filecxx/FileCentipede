@@ -5,7 +5,7 @@ Queries the progress of a file transfer task. Although [task_status](rpc_task_st
 ---
 ### Message type: task_progress
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -22,7 +22,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

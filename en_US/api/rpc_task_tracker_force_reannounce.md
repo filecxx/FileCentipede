@@ -7,7 +7,7 @@ Forces a BT transfer task to re-announce itself to a specific tracker or to all 
 ---
 ### Message Type: task_tracker_force_reannounce
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

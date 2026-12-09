@@ -5,7 +5,7 @@ Redownloads a file transfer task.
 ---
 ### Message type: task_redownload
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

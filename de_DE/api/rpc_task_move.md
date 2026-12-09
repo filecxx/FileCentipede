@@ -5,7 +5,7 @@ Moves the save path of a file transfer task.
 ---
 ### Message type: task_move
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

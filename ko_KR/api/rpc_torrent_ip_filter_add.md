@@ -5,7 +5,7 @@ Blocks IP ranges of torrent task peers.
 ---
 ### Message Type: torrent_ip_filter_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -19,7 +19,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

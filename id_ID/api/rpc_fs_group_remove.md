@@ -5,7 +5,7 @@ Remove a file browser group.
 ---
 ### Message type: fs_group_remove
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

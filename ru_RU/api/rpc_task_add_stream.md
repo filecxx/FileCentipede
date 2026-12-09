@@ -11,7 +11,7 @@ Creates a stream media transfer task, for example m3u8 or mpd.
 ---
 ### Message type: task_add_stream
 
-**Client → Server**
+**Client -> Server**
 
 `type` does not need to be specified. Most parameters are the same as for http tasks (see [task_add](rpc_task_add.md)); the server infers the type from `uri`.
 

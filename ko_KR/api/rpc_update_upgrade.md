@@ -5,7 +5,7 @@ Downloads and applies the update. The server replies with an [update_status](rpc
 ---
 ### Message Type: update_upgrade
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {

@@ -8,7 +8,7 @@ Creates a BT torrent from a local file or directory and saves it to the given pa
 ---
 ### Message Type: torrent_create
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -30,7 +30,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 When `create_task` is `true`:
 

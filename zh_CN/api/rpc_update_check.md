@@ -5,7 +5,7 @@ Checks for updates. The server replies with an [update_status](rpc_update_status
 ---
 ### Message Type: update_check
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {

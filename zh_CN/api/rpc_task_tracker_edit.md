@@ -5,7 +5,7 @@ Edits one entry in the tracker list of a BT transfer task.
 ---
 ### Message Type: task_tracker_edit
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

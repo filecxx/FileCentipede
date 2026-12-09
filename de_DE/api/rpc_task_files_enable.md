@@ -5,7 +5,7 @@ Enables or disables a sub-file in a file transfer task that contains multiple fi
 ---
 ### Message type: task_files_enable
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

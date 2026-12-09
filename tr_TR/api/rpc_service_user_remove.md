@@ -9,7 +9,7 @@ Remove an authenticated user. The primary key is `username`.
 ---
 ### Message type: service_user_remove
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -22,7 +22,7 @@ Remove an authenticated user. The primary key is `username`.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

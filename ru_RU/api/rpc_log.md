@@ -7,7 +7,7 @@ Gets server logs, such as `ip_filter`.
 ---
 ### Message Type: log
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -21,7 +21,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

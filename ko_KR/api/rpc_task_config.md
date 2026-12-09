@@ -5,7 +5,7 @@ Queries the full configuration of a task. Usually used to query before [task_edi
 ---
 ### Message type: task_config
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

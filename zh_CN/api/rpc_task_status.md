@@ -5,7 +5,7 @@ Queries the status of a single file transfer task. To query all tasks, see [task
 ---
 ### Message type: task_status
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -23,7 +23,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Converts a magnet link to a BT torrent file.
 ---
 ### Message Type: magnet_to_torrent
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -21,7 +21,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|
@@ -34,7 +34,7 @@ Example:
 
 Queries the status of magnet-to-torrent conversion. This is the overall status of all conversions, not of a single one.
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Edit a file browser group.
 ---
 ### Message type: fs_group_edit
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -20,7 +20,7 @@ Edit a file browser group.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

@@ -12,7 +12,7 @@ List, add, update and remove proxies, test proxies, and extract proxies from tex
 
 List all proxies.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -20,7 +20,7 @@ List all proxies.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|
@@ -42,7 +42,7 @@ Item:
 
 Add a proxy. The name is the primary key.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -61,7 +61,7 @@ Add a proxy. The name is the primary key.
 
 Update a proxy. The name is the primary key.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -80,7 +80,7 @@ Update a proxy. The name is the primary key.
 
 Remove a proxy.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -94,7 +94,7 @@ Remove a proxy.
 
 Test proxies. When the test finishes, the server returns a proxy_test message.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -109,7 +109,7 @@ Test proxies. When the test finishes, the server returns a proxy_test message.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|
@@ -133,7 +133,7 @@ Test proxies. When the test finishes, the server returns a proxy_test message.
 
 Extract proxies from a string and test them.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -148,7 +148,7 @@ Extract proxies from a string and test them.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

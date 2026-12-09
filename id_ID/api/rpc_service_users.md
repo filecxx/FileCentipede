@@ -9,7 +9,7 @@ Get the list of users added under Settings -> Service -> Authentication, includi
 ---
 ### Message type: service_users
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -17,7 +17,7 @@ Get the list of users added under Settings -> Service -> Authentication, includi
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

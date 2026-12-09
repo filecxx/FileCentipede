@@ -5,7 +5,7 @@ Dynamically adds peers to a BT transfer task.
 ---
 ### Message Type: task_peer_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

@@ -11,7 +11,7 @@ Creates a new file transfer task, which can be a download or an upload depending
 ---
 ### Message type: task_add
 
-**Client → Server**
+**Client -> Server**
 
 `type` does not need to be specified; the server infers it from `uri`. All parameters have default values (see [rpc_configs.md](rpc_configs.md)); by default only the `uri` option is needed.
 

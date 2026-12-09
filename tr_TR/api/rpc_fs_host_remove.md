@@ -5,7 +5,7 @@ Remove a file browser host.
 ---
 ### Message type: fs_host_remove
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

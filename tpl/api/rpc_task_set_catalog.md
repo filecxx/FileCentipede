@@ -5,7 +5,7 @@ Sets the catalog of a file transfer task. The server broadcasts a `task_config` 
 ---
 ### Message type: task_set_catalog
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

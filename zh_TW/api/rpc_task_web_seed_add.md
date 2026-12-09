@@ -5,7 +5,7 @@ Adds a web seed URL to a BT or ed2k task. The task then also downloads the file 
 ---
 ### Message Type: task_web_seed_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

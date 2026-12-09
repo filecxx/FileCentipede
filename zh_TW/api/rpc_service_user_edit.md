@@ -5,7 +5,7 @@ Edit an authenticated user. The primary key is `username`.
 ---
 ### Message type: service_user_edit
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -48,7 +48,7 @@ Edit an authenticated user. The primary key is `username`.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

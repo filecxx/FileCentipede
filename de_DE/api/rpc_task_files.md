@@ -10,7 +10,7 @@ Torrent, stream, and folder transfer tasks usually contain multiple files. [task
 ---
 ### Message type: task_files
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -31,7 +31,7 @@ Example (`type` 2 means torrent):
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

@@ -11,7 +11,7 @@ Creates a file transfer task from a local file, for example a torrent, m3u8, or 
 ---
 ### Message type: task_add_file
 
-**Client → Server**
+**Client -> Server**
 
 `type` does not need to be specified; the server infers the task type from the file extension in `path`, for example xxx.torrent is a torrent task and m3u8 is a stream task.
 

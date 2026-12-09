@@ -12,7 +12,7 @@ List, add, update and remove HTTP mirrors.
 
 List all mirrors.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -20,7 +20,7 @@ List all mirrors.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|
@@ -43,7 +43,7 @@ Item:
 
 Add a mirror.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -71,7 +71,7 @@ Add a mirror.
 
 Update a mirror.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -101,7 +101,7 @@ Update a mirror.
 
 Remove a mirror.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

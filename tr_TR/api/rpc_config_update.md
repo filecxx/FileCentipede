@@ -8,7 +8,7 @@ Updates settings as key: value JSON; the only keys are `name` and `config`.
 ---
 ### Message Type: config_update
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Edits one entry in the web seed list of a BT transfer task.
 ---
 ### Message Type: task_web_seed_edit
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

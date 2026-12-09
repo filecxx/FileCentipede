@@ -5,7 +5,7 @@ Converts a ts media file to mkv.
 ---
 ### Message Type: transcoding_media
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -31,7 +31,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

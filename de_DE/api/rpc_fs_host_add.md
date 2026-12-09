@@ -5,7 +5,7 @@ Add a file browser host.
 ---
 ### Message type: fs_host_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -44,7 +44,7 @@ Example (`type` 2 means WebDAV; the comment is only an explanation and cannot ap
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

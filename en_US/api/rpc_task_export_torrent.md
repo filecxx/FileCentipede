@@ -5,7 +5,7 @@ Exports the torrent file of a BT transfer task to a local path.
 ---
 ### Message Type: task_export_torrent
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

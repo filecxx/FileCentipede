@@ -5,7 +5,7 @@ Removes a tracker from a BT task.
 ---
 ### Message Type: task_tracker_remove
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

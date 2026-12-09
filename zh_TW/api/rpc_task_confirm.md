@@ -11,7 +11,7 @@ Confirms a created file transfer task; the task only actually starts downloading
 ---
 ### Message type: task_confirm
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

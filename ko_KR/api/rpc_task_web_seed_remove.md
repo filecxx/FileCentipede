@@ -5,7 +5,7 @@ Removes a web seed URL from a BT task.
 ---
 ### Message Type: task_web_seed_remove
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

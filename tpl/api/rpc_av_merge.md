@@ -5,7 +5,7 @@ Merges media files, for example video and audio; multiple different files are al
 ---
 ### Message Type: av_merge
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -23,7 +23,7 @@ Example:
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

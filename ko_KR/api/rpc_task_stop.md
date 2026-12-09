@@ -5,7 +5,7 @@ Stops a task that is currently transferring. If the task is already stopped, not
 ---
 ### Message type: task_stop
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

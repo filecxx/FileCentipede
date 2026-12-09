@@ -5,7 +5,7 @@ Get the list of added remote clients, i.e. the list under Menu -> Remote in the 
 ---
 ### Message type: remote_clients
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -13,7 +13,7 @@ Get the list of added remote clients, i.e. the list under Menu -> Remote in the 
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Dynamically adds a tracker to a BT transfer task.
 ---
 ### Message Type: task_tracker_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Get the list of groups and hosts in the file browser.
 ---
 ### Message type: nfs_hosts
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -13,7 +13,7 @@ Get the list of groups and hosts in the file browser.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

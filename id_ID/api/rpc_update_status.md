@@ -5,7 +5,7 @@ Queries the update status. The replies to [update_check](rpc_update_check.md) an
 ---
 ### Message Type: update_status
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -13,7 +13,7 @@ Queries the update status. The replies to [update_check](rpc_update_check.md) an
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

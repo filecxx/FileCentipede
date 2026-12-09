@@ -10,7 +10,7 @@ Renames a file transfer task or a sub-file in the task.
 ---
 ### Message type: task_rename
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

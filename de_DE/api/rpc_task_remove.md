@@ -5,7 +5,7 @@ Removes a file transfer task. After it runs, the server broadcasts the same mess
 ---
 ### Message type: task_remove
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Add an authenticated user.
 ---
 ### Message type: service_user_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -48,7 +48,7 @@ Add an authenticated user.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

@@ -5,7 +5,7 @@ Resumes a file transfer task that has stopped or hit an error. For example, resu
 ---
 ### Message type: task_resume
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

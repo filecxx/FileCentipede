@@ -12,7 +12,7 @@ List, add, update and remove site rules.
 
 List all site rules.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -20,7 +20,7 @@ List all site rules.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|
@@ -44,7 +44,7 @@ Item:
 
 Add a rule.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -61,7 +61,7 @@ Add a rule.
 
 Update a rule.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -79,7 +79,7 @@ Update a rule.
 
 Remove a rule.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

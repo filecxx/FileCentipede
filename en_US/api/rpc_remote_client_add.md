@@ -10,7 +10,7 @@ Add a remote host, i.e. Menu -> Remote in the client.
 ---
 ### Message type: remote_client_add
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

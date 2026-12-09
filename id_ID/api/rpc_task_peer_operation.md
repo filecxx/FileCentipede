@@ -5,7 +5,7 @@ Performs an operation on peers of a BT or ed2k transfer task, such as disconnect
 ---
 ### Message Type: task_peer_operation
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

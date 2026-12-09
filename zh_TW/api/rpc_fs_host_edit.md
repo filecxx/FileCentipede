@@ -5,7 +5,7 @@ Edit a file browser host.
 ---
 ### Message type: fs_host_edit
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -24,7 +24,7 @@ Edit a file browser host.
 | `no_task_record` | `bool` | No task records; they are not persisted to the database |
 | `attr` | `object` | Attributes, e.g. user_agent and headers for webdav |
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|

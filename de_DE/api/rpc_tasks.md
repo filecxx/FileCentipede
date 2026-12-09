@@ -10,7 +10,7 @@ Gets the list of file transfer tasks.
 ---
 ### Message type: tasks
 
-**Client → Server**
+**Client -> Server**
 
 Query all tasks:
 

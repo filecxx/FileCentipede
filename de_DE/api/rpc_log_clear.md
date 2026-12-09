@@ -5,7 +5,7 @@ Clears logs, such as `ip_filter`.
 ---
 ### Message Type: log_clear
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|

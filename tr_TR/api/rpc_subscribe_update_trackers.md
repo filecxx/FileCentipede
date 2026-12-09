@@ -7,7 +7,7 @@ Updates the trackers of the subscription with the given id.
 ---
 ### Message Type: subscribe_update_trackers
 
-**Client → Server**
+**Client -> Server**
 
 Update all subscriptions:
 ```json

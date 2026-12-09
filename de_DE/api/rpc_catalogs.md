@@ -11,7 +11,7 @@ List, add, edit, remove and merge task catalogs.
 
 List all catalogs.
 
-**Client → Server**
+**Client -> Server**
 
 ```json
 {
@@ -19,7 +19,7 @@ List all catalogs.
 }
 ```
 
-**Server → Client**
+**Server -> Client**
 
 | Field | Type | Description |
 |---|---|---|
@@ -42,7 +42,7 @@ Item:
 
 Add a catalog.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -68,7 +68,7 @@ Add a catalog.
 
 Edit a catalog.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -94,7 +94,7 @@ Edit a catalog.
 
 Remove a catalog.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
@@ -114,7 +114,7 @@ Remove a catalog.
 
 Merge multiple catalogs into one.
 
-**Client → Server**
+**Client -> Server**
 
 | Field | Type | Description |
 |---|---|---|
