@@ -138,7 +138,7 @@ code
 }
 .nav .tool_button
 {
-    margin: 4px;
+    margin: 4px 2px 4px 2px;
 }
 .nav a
 {
@@ -232,6 +232,15 @@ code
 .nav .documentation_:active
 {
     background: url("images/16/book.png") 4px 8px no-repeat,linear-gradient(to bottom,#a7a7a8 0%,#cccdce 100%);
+}
+
+.nav .api_
+{
+    background: url("images/16/api.png") 4px 8px no-repeat;
+}
+.nav .api_:active
+{
+    background: url("images/16/api.png") 4px 8px no-repeat,linear-gradient(to bottom,#a7a7a8 0%,#cccdce 100%);
 }
 
 /************************/

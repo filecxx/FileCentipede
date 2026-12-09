@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Krei adreson - File Centipede</title>
+    <link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon" />
+    <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="../../style/base.css">
+    <link rel="stylesheet" href="../../style/highlight.github.css">
+    <script src="../../script/highlight.pack.js"></script>
+    <script type="text/javascript">
+
+</script> 
+
+</head>
+<body>
+
+<div class="central">
+    <div class="nav">
+    <div class="links_">
+        <a class="tool_button home_" href="../index.html">Hejmo</a>
+        <a class="tool_button download_" href="../index.html#downloads">Elŝuti</a>
+        <a class="tool_button features_" href="../index.html#features">Funkcioj</a>
+        <a class="tool_button screenshot_" href="../screenshot.html">Ekrankopio 1</a>
+        <a class="tool_button screenshot_" href="../screenshot_browser_extension.html">Ekrankopio 2</a>
+        <a class="tool_button documentation_" href="../documentation.html">Manuala</a>
+        <a class="tool_button api_" href="../api.html">API</a>
+
+        <div class="group_end_">
+            <a class="tool_button donate_" href="https://w.filecxx.com" rel="nofollow">Aĉeti</a>
+        </div>
+
+    </div>
+</div>
+
+    <div class="header">
+    <div class="top_">
+        <a href="http://filecxx.com" class="logo_"></a>
+        <div class="name_">
+            <h1><a href="http://filecxx.com">File Centipede</a></h1>
+            <div class="text_"> - Since 2022</div>
+        </div>
+        <div class="languages_">
+            <div class="current_">Esperanto</div>
+            <div class="items_">
+                <a class="item_" href="/en_US/index.html">English</a>
+                <a class="item_" href="/zh_CN/index.html">简体中文</a>
+                <a class="item_" href="/zh_TW/index.html">繁體中文</a>
+                <a class="item_" href="/ru_RU/index.html">Русский</a>
+                <a class="item_" href="/ko_KR/index.html">한국어</a>
+                <a class="item_" href="/de_DE/index.html">Deutsch</a>
+                <a class="item_" href="/id_ID/index.html">Indonesia</a>
+                <a class="item_" href="/tr_TR/index.html">Turkish</a>
+                <a class="item_" href="/eo_001/index.html">Esperanto</a>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    <div class="body">
+        <div class="section">
+            <h1>Krei adreson</h1>
+        </div>
+
+        <div class="section">
+            <h2>Javascript</h2>
+            <p>Se vi funkciigas retejon.</p>
+            <p>Enmetu ĉi tiun skripton en vian retpaĝon, aŭ metu la skriptokodon en vian retpaĝon, sed pli bona maniero estas meti la skripton en vian retejon, por okazo se ĉi tiu retejo ne estas enline.</p>
+            <div>
+                <pre><xmp><script1 src="//filecxx.com/script/create_filec_address.js"></script1></xmp></pre>
+            </div>
+            <div>
+                <a href="../../script/create_filec_address.js">Elŝuta skripto</a>
+            </div>
+
+            <div>
+                <h3>Uzado:</h3>
+                <p>
+                    Pasigu JSON al la funkcio create_filec_address; por la JSON-kampoj vidu
+                    <a href="#json_fields">JSON</a>
+                </p>
+                <pre><code>create_filec_address({uri:"http://...."});</code></pre>
+            </div>
+
+            <div>
+                <h4>Sample:</h4>
+                <a href="fileu:0eyJ1cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZmlsZWN4eC9GaWxlQ2VudGlwZWRlL3Jhdy9tYWluL3JlbGVhc2UvY2hyb21lLmNyeCJ9">
+                    fileu:0eyJ1cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZmlsZWN4eC9GaWxlQ2VudGlwZWRlL3Jhdy9tYWluL3JlbGVhc2UvY2hyb21lLmNyeCJ9
+                </a>
+            </div>
+        </div>
+
+        <div class="section">
+            <div style="margin-top: 24px">
+                <p>
+                    Se vi volas kaŝi vian realan adreson de uzantoj aŭ doni iujn limigojn al uzanta elŝuto, vi devus uzi la ilon 'create address' de la programaro; ĝi povas generi ĉifritan adreson.
+                </p>
+                <p>
+                    (Javascript ne povas krei ĉifritan adreson.)
+                </p>
+            </div>
+            <div>
+                <img src="../../images/tools/screenshot_create_address.png" alt="Krei adreson">
+            </div>
+        </div>
+
+        <div class="section json_keys" id="json_fields">
+            <h2>JSON: Aldoni taskon</h2>
+            <div>
+                Vi povas uzi JSON kiel adreson por aldoni taskon, sed memoru, ke la JSON-ĉeno devas esti en unu linio.
+                <br/>
+                <br/>
+                <img src="../../images/tools/screenshot_add_json_task.png" alt="">
+            </div>
+
+            <table class="grid" style="margin-top: 12px">
+                <thead>
+                <tr>
+                    <td>Ŝlosilo</td>
+                    <td>Tipo</td>
+                    <td style="width: 140px">Priskribo</td>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>uri</td>
+                    <td>Ĉeno</td>
+                    <td>Adreso</td>
+                </tr>
+                </tbody>
+            </table>
+
+            <h4>HTTP / HTTPS / Stream Laŭvola</h4>
+            <table class="grid" style="margin-top: 12px">
+                <thead>
+                <tr>
+                    <td>Ŝlosilo</td>
+                    <td>Tipo</td>
+                    <td style="width: 140px">Priskribo</td>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>method</td>
+                    <td>Ĉeno</td>
+                    <td>GET, POST ... You know the thing</td>
+                </tr>
+                <tr>
+                    <td>catalog</td>
+                    <td>Ĉeno</td>
+                    <td>Katalogo</td>
+                </tr>
+                <tr>
+                    <td>page_url</td>
+                    <td>Ĉeno</td>
+                    <td>Paĝa URL</td>
+                </tr>
+                <tr>
+                    <td>user_agent</td>
+                    <td>Ĉeno</td>
+                    <td>User Agent</td>
+                </tr>
+                <tr>
+                    <td>cookies</td>
+                    <td>Ĉeno</td>
+                    <td>Cookies</td>
+                </tr>
+                <tr>
+                    <td>headers</td>
+                    <td>Ĉeno</td>
+                    <td>HTTP Headers</td>
+                </tr>
+                <tr>
+                    <td>content_type</td>
+                    <td>Ĉeno</td>
+                    <td>Content Type (for HTTP POST)</td>
+                </tr>
+                <tr>
+                    <td>data</td>
+                    <td>Ĉeno</td>
+                    <td>HTTP request data</td>
+                </tr>
+                <tr>
+                    <td>connect_timeout</td>
+                    <td>Nombro</td>
+                    <td>Konekta tempolimo</td>
+                </tr>
+                <tr>
+                    <td>max_connections</td>
+                    <td>Nombro</td>
+                    <td>Maksimumaj konektoj</td>
+                </tr>
+                <tr>
+                    <td>max_redirect</td>
+                    <td>Nombro</td>
+                    <td>Maksimumaj redirektoj</td>
+                </tr>
+                <tr>
+                    <td>max_retry</td>
+                    <td>Nombro</td>
+                    <td>Maksimumaj reprovoj</td>
+                </tr>
+                <tr>
+                    <td>file_name</td>
+                    <td>Ĉeno</td>
+                    <td>Dosiernomo</td>
+                </tr>
+                <tr>
+                    <td>speed_limit_download</td>
+                    <td>Nombro</td>
+                    <td>Elŝuta rapidec-limo</td>
+                </tr>
+                <tr>
+                    <td>auto_rename_file</td>
+                    <td>bool</td>
+                    <td>Aŭtomate renomigi dosieron</td>
+                </tr>
+                <tr>
+                    <td>ignore_remote_modified</td>
+                    <td>Nombro</td>
+                    <td>Ignori malproksime modifitan</td>
+                </tr>
+                <tr>
+                    <td>ignore_server_busy</td>
+                    <td>Nombro</td>
+                    <td>Ignori okupitan servilon</td>
+                </tr>
+                <tr>
+                    <td>ignore_http_error</td>
+                    <td>Nombro</td>
+                    <td>Ignori HTTP-eraron</td>
+                </tr>
+                </tbody>
+            </table>
+
+            <h4>FTP / FTPS Laŭvola</h4>
+            <table class="grid" style="margin-top: 12px">
+                <thead>
+                <tr>
+                    <td>Ŝlosilo</td>
+                    <td>Tipo</td>
+                    <td style="width: 140px">Priskribo</td>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>catalog</td>
+                    <td>Ĉeno</td>
+                    <td>Katalogo</td>
+                </tr>
+                <tr>
+                    <td>page_url</td>
+                    <td>Ĉeno</td>
+                    <td>Paĝa URL</td>
+                </tr>
+                <tr>
+                    <td>connect_timeout</td>
+                    <td>Nombro</td>
+                    <td>Konekta tempolimo</td>
+                </tr>
+                <tr>
+                    <td>max_connections</td>
+                    <td>Nombro</td>
+                    <td>Maksimumaj konektoj</td>
+                </tr>
+                <tr>
+                    <td>max_retry</td>
+                    <td>Nombro</td>
+                    <td>Maksimumaj reprovoj</td>
+                </tr>
+                <tr>
+                    <td>file_name</td>
+                    <td>Ĉeno</td>
+                    <td>Dosiernomo</td>
+                </tr>
+                <tr>
+                    <td>user</td>
+                    <td>Ĉeno</td>
+                    <td>Uzantnomo</td>
+                </tr>
+                <tr>
+                    <td>pass</td>
+                    <td>Ĉeno</td>
+                    <td>Pasvorto</td>
+                </tr>
+                <tr>
+                    <td>speed_limit_download</td>
+                    <td>Nombro</td>
+                    <td>Elŝuta rapidec-limo</td>
+                </tr>
+                <tr>
+                    <td>speed_limit_upload</td>
+                    <td>Nombro</td>
+                    <td>Alŝuta rapidec-limo</td>
+                </tr>
+                <tr>
+                    <td>auto_rename_file</td>
+                    <td>bool</td>
+                    <td>Aŭtomate renomigi dosieron</td>
+                </tr>
+                <tr>
+                    <td>ignore_server_busy</td>
+                    <td>Nombro</td>
+                    <td>Ignori okupitan servilon</td>
+                </tr>
+                </tbody>
+            </table>
+
+            <h4>Magnet / HASH Laŭvola</h4>
+            <table class="grid" style="margin-top: 12px">
+                <thead>
+                <tr>
+                    <td>Ŝlosilo</td>
+                    <td>Tipo</td>
+                    <td style="width: 140px">Priskribo</td>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>catalog</td>
+                    <td>Ĉeno</td>
+                    <td>Katalogo</td>
+                </tr>
+                <tr>
+                    <td>page_url</td>
+                    <td>Ĉeno</td>
+                    <td>Paĝa URL</td>
+                </tr>
+                <tr>
+                    <td>max_connections</td>
+                    <td>Nombro</td>
+                    <td>Maksimumaj konektoj</td>
+                </tr>
+                <tr>
+                    <td>file_name</td>
+                    <td>Ĉeno</td>
+                    <td>Dosiernomo</td>
+                </tr>
+                <tr>
+                    <td>speed_limit_download</td>
+                    <td>Nombro</td>
+                    <td>Elŝuta rapidec-limo</td>
+                </tr>
+                <tr>
+                    <td>speed_limit_upload</td>
+                    <td>Nombro</td>
+                    <td>Alŝuta rapidec-limo</td>
+                </tr>
+                <tr>
+                    <td>auto_rename_file</td>
+                    <td>bool</td>
+                    <td>Aŭtomate renomigi dosieron</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_ratio</td>
+                    <td>Nombro</td>
+                    <td>Semada limo, proporcio</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_minutes</td>
+                    <td>Nombro</td>
+                    <td>Semada limo, minutoj</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_size</td>
+                    <td>Nombro</td>
+                    <td>Semada limo, grandeco</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_act</td>
+                    <td>Nombro</td>
+                    <td>Semada limo, ago</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_speed_limit</td>
+                    <td>Nombro</td>
+                    <td>Semada limo, rapidec-limo</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_ratio_enable</td>
+                    <td>bool</td>
+                    <td>Semada limo, proporcio ŝaltita</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_minutes_enable</td>
+                    <td>bool</td>
+                    <td>Semada limo, minutoj ŝaltitaj</td>
+                </tr>
+                <tr>
+                    <td>seeding_limit_size_enable</td>
+                    <td>bool</td>
+                    <td>Semada limo, grandeco ŝaltita</td>
+                </tr>
+                <tr>
+                    <td>without_confirm</td>
+                    <td>bool</td>
+                    <td>Sen konfirmo</td>
+                </tr>
+                <tr>
+                    <td>sequential</td>
+                    <td>bool</td>
+                    <td>Sinsekva elŝuto</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+        
+    </div>
+
+    <div class="footer">
+    <div class="copyright_">
+        <span> © 2026, filecxx.com</span>
+        <div class="email_">
+            <b>EMAIL:</b>
+            <a href="mailto:123123@123.com" id="contact_email">123123@123.com</a>
+        </div>
+        <div class="contact_"></div>
+    </div>
+</div>
+
+</div>
+<script src="../../script/base.js"></script>
+<script>
+    (function(){
+        var codes = document.getElementsByTagName("code");
+
+        for(var i=0;i<codes.length;++i){
+            hljs.highlightBlock(codes[i]);
+        }
+    })();
+</script>
+</body>
+</html>

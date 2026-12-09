@@ -1,4 +1,7 @@
 {
+    "app_description":{
+        "message": "Pobieraj pliki, filmy, dźwięki i obrazy ze stron internetowych."
+    },
     "subtitles": {
         "message": "Napisy na filmie obcojęzycznym"
     },
@@ -432,7 +435,7 @@
         "message": "File Centipede"
     },
     "import": {
-        "message": "Import"
+        "message": "Importuj"
     },
     "custom_rule_tips_": {
         "message": "W przypadku wybrania wielu ustawień adres URL zostanie uznany za prawidłowy tylko wtedy, gdy wszystkie ustawienia zostaną dopasowane."
@@ -552,7 +555,7 @@
         "message": "Potencjalne Klucze"
     },
     "start": {
-        "message": "Start"
+        "message": "Rozpocznij"
     },
     "rules": {
         "message": "Reguły"
@@ -874,5 +877,29 @@
     },
     "video_preview_performance_warning_": {
         "message": "<b>Ostrzeżenie dotyczące wydajności:</b><br/>W środowiskach bez dekodowania sprzętowego (np. Linux + NVIDIA) jednoczesne odtwarzanie wielu filmów w rozdzielczości 1080p lub wyższej może wyczerpać pamięć systemową lub pamięć wideo, powodując awarię tego rozszerzenia lub zawieszenie systemu. To rozszerzenie zostało poddane szeroko zakrojonej optymalizacji w celu złagodzenia tych problemów, ale odtwarzanie wideo nadal podlega mechanizmom dekodowania i zarządzania zasobami przeglądarki, co uniemożliwia ich całkowite uniknięcie."
+    },
+    "webpage": {
+        "message": "Strona internetowa"
+    },
+    "context_menu": {
+        "message": "Menu kontekstowe"
+    },
+    "default_behavior": {
+        "message": "Zachowanie domyślne"
+    },
+    "current_download_manager": {
+        "message": "Bieżący menedżer pobierania"
+    },
+    "webpage_context_menu_tips_": {
+        "message": "<b>Zachowanie domyślne</b>: <br/>Pliki są wysyłane do aktualnie wybranego menedżera pobierania. <br/>Jeśli wybrano przeglądarkę, pliki są wysyłane do ostatnio wybranego menedżera pobierania.<br/><br/> <b>Bieżący menedżer pobierania</b>:<br/> Pliki są zawsze wysyłane do aktualnie wybranego menedżera pobierania, łącznie z przeglądarką.<br/><br/><b>Wyłącz</b>:<br/> Ta opcja nie jest już wyświetlana w menu kontekstowym strony internetowej."
+    },
+    "unset": {
+        "message": "Nie ustawiono"
+    },
+    "always": {
+        "message": "Zawsze"
+    },
+    "auto": {
+        "message": "Automatycznie"
     }
 }

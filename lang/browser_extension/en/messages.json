@@ -878,5 +878,29 @@
     },
     "video_preview_performance_warning_": {
         "message": "<b>Performance Warning:</b><br/>In environments without hardware decoding (e.g., Linux + NVIDIA), playing multiple videos at 1080p or higher simultaneously may exhaust system memory or video memory, causing this extension to crash or the system to freeze. This extension has undergone extensive optimization to mitigate these issues, but video playback is still subject to the browser's own decoding and resource management mechanisms, making them impossible to avoid completely."
+    },
+    "webpage": {
+        "message": "Webpage"
+    },
+    "context_menu": {
+        "message": "Context menu"
+    },
+    "default_behavior": {
+        "message": "Default behavior"
+    },
+    "current_download_manager": {
+        "message": "Current download manager"
+    },
+    "webpage_context_menu_tips_": {
+        "message": "<b>Default behavior</b>: <br/>Downloads are sent to the currently selected download manager. <br/>If the browser is selected, downloads are sent to the last selected download manager.<br/><br/> <b>Current download manager</b>:<br/> Downloads are always sent to the currently selected download manager, including the browser.<br/><br/><b>Disable</b>:<br/> This option no longer appears in the webpage context menu."
+    },
+    "unset": {
+        "message": "Unset"
+    },
+    "always": {
+        "message": "Always"
+    },
+    "auto": {
+        "message": "Auto"
     }
 }

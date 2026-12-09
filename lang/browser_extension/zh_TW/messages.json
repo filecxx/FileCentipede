@@ -1,4 +1,7 @@
 {
+  "app_description":{
+    "message": "從網頁下載檔案、影片、音訊和圖片。"
+  },
   "subtitles": {
     "message": "字幕"
   },
@@ -270,7 +273,7 @@
     "message": "說明文件"
   },
   "appname": {
-    "message": "File Centipede"
+    "message": "檔案蜈蚣"
   },
   "unselect": {
     "message": "取消選取"
@@ -877,5 +880,29 @@
   },
   "video_preview_performance_warning_": {
     "message": "<b>效能警告：</b><br/>在沒有硬體解碼的環境（例如 Linux + NVIDIA）中，同時播放多個 1080p 或更高解析度的影片可能會耗盡系統記憶體或顯示記憶體，導致此擴充套件崩潰或系統凍結。此擴充套件已進行大量最佳化以減輕這些問題，但影片播放仍受瀏覽器自身的解碼與資源管理機制影響，因此無法完全避免。"
+  },
+  "webpage": {
+    "message": "網頁"
+  },
+  "context_menu": {
+    "message": "右鍵選單"
+  },
+  "default_behavior": {
+    "message": "預設行為"
+  },
+  "current_download_manager": {
+    "message": "目前的下載管理器"
+  },
+  "webpage_context_menu_tips_": {
+    "message": "<b>預設行為</b>: <br/>下載將傳送到目前選擇的下載管理器。 <br/>如果選擇的是瀏覽器，下載將傳送到上一次選擇的下載管理器。<br/><br/> <b>目前的下載管理器</b>:<br/> 下載一律傳送到目前選擇的下載管理器，包括瀏覽器。<br/><br/><b>停用</b>:<br/> 此選項將不再顯示在網頁右鍵選單中。"
+  },
+  "unset": {
+    "message": "取消設定"
+  },
+  "always": {
+    "message": "總是"
+  },
+  "auto": {
+    "message": "自動"
   }
 }

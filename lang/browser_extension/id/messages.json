@@ -1,4 +1,7 @@
 {
+    "app_description":{
+        "message": "Unduh file, video, audio, dan gambar dari halaman web."
+    },
     "subtitles": {
         "message": "Subtitel"
     },
@@ -240,7 +243,7 @@
         "message": "Anda dapat membuat aturan khusus untuk jenis file tertentu, seperti lirik atau subtitel. Selama halaman web berisi sumber daya ini, sumber daya tersebut akan terdeteksi. Sumber daya yang terdeteksi kemudian akan muncul di bagian kustom popup di sudut kanan atas, serta di penjelajah sumber daya."
     },
     "file": {
-        "message": "File"
+        "message": "Berkas"
     },
     "documentation": {
         "message": "Dokumentasi"
@@ -300,7 +303,7 @@
         "message": "Salin"
     },
     "edit": {
-        "message": "Edit"
+        "message": "Ubah"
     },
     "scripts": {
         "message": "Skrip"
@@ -354,7 +357,7 @@
         "message": "Saat Anda memulai tugas unduhan, browser akan menangani unduhan jika memenuhi pengaturan yang ditentukan. Opsi ini diprioritaskan di atas semua pengaturan lainnya. Namun, perlu diingat bahwa ini tidak berlaku untuk file video dan audio yang ditangkap. Untuk file-file ini, pengelola unduhan tetap akan digunakan, karena alat unduhan bawaan browser tidak dirancang untuk menanganinya."
     },
     "crawler": {
-        "message": "Crawler"
+        "message": "Perayap"
     },
     "service": {
         "message": "Layanan"
@@ -543,7 +546,7 @@
         "message": "Video"
     },
     "browser": {
-        "message": "Browser"
+        "message": "Peramban"
     },
     "height": {
         "message": "Tinggi"
@@ -874,5 +877,29 @@
     },
     "video_preview_performance_warning_": {
         "message": "<b>Peringatan Kinerja:</b><br/>Di lingkungan tanpa dekode perangkat keras (misalnya Linux + NVIDIA), memutar beberapa video pada 1080p atau lebih tinggi secara bersamaan dapat menghabiskan memori sistem atau memori video, menyebabkan ekstensi ini crash atau sistem hang. Ekstensi ini telah dioptimalkan secara ekstensif untuk mengurangi masalah tersebut, tetapi pemutaran video tetap tunduk pada mekanisme dekode dan pengelolaan sumber daya milik browser itu sendiri, sehingga tidak dapat dihindari sepenuhnya."
+    },
+    "webpage": {
+        "message": "Halaman web"
+    },
+    "context_menu": {
+        "message": "Menu konteks"
+    },
+    "default_behavior": {
+        "message": "Perilaku default"
+    },
+    "current_download_manager": {
+        "message": "Pengelola unduhan saat ini"
+    },
+    "webpage_context_menu_tips_": {
+        "message": "<b>Perilaku default</b>: <br/>Unduhan dikirim ke pengelola unduhan yang sedang dipilih. <br/>Jika browser dipilih, unduhan dikirim ke pengelola unduhan yang terakhir dipilih.<br/><br/> <b>Pengelola unduhan saat ini</b>:<br/> Unduhan selalu dikirim ke pengelola unduhan yang sedang dipilih, termasuk browser.<br/><br/><b>Nonaktifkan</b>:<br/> Opsi ini tidak lagi muncul di menu konteks halaman web."
+    },
+    "unset": {
+        "message": "Belum diatur"
+    },
+    "always": {
+        "message": "Selalu"
+    },
+    "auto": {
+        "message": "Otomatis"
     }
 }

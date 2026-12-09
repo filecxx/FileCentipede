@@ -1,4 +1,7 @@
 {
+    "app_description":{
+        "message": "Web sayfalarından dosya, video, ses ve resim indirin."
+    },
     "subtitles": {
         "message": "Altyazılar"
     },
@@ -874,5 +877,29 @@
     },
     "video_preview_performance_warning_": {
         "message": "<b>Performans Uyarısı:</b><br/>Donanım kod çözmenin olmadığı ortamlarda (ör. Linux + NVIDIA), aynı anda birden fazla 1080p veya daha yüksek çözünürlüklü video oynatmak sistem belleğini veya video belleğini tüketebilir ve bu uzantının çökmesine ya da sistemin kilitlenmesine neden olabilir. Bu uzantı bu sorunları azaltmak için kapsamlı şekilde optimize edilmiştir, ancak video oynatma yine de tarayıcının kendi kod çözme ve kaynak yönetimi mekanizmalarına bağlı olduğundan tamamen önlenemez."
+    },
+    "webpage": {
+        "message": "Web sayfası"
+    },
+    "context_menu": {
+        "message": "Bağlam menüsü"
+    },
+    "default_behavior": {
+        "message": "Varsayılan davranış"
+    },
+    "current_download_manager": {
+        "message": "Geçerli indirme yöneticisi"
+    },
+    "webpage_context_menu_tips_": {
+        "message": "<b>Varsayılan davranış</b>: <br/>İndirmeler şu anda seçili olan indirme yöneticisine gönderilir. <br/>Tarayıcı seçiliyse indirmeler en son seçilen indirme yöneticisine gönderilir.<br/><br/> <b>Geçerli indirme yöneticisi</b>:<br/> İndirmeler, tarayıcı dahil, her zaman şu anda seçili olan indirme yöneticisine gönderilir.<br/><br/><b>Devre dışı bırak</b>:<br/> Bu seçenek artık web sayfası bağlam menüsünde görünmez."
+    },
+    "unset": {
+        "message": "Ayarlanmadı"
+    },
+    "always": {
+        "message": "Her zaman"
+    },
+    "auto": {
+        "message": "Otomatik"
     }
 }

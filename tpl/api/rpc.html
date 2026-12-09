@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>API - ${software_name_}</title>
+    <link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon" />
+    <link rel="icon" href="../../favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="../../style/base.css?v=2">
+    <link rel="stylesheet" href="../../style/markdown.css?v=1">
+    <link rel="stylesheet" href="../../style/highlight.github.css">
+    <link rel="stylesheet" href="../../script/ui/theme/ui.Panel.css">
+    <link rel="stylesheet" href="../../script/ui/theme/ui.Window.css">
+    <script src="../../script/std.min.js"></script>
+    <script src="../../script/ui/ui.Panel.js"></script>
+    <script src="../../script/ui/ui.Window.js"></script>
+    <script src="../../script/highlight.pack.js"></script>
+    <script src="../../script/marked.umd.js"></script>
+    <style>
+        iframe
+        {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="central">
+    ${@import ../tpl/tpl_nav.html}
+    ${@import ../tpl/tpl_header.html}
+
+    <div class="body">
+        <div class="section">
+            <h1>RPC API</h1>
+        </div>
+        <div class="section">
+            <div class='markdown_view'>
+                <iframe title="${websocket_protocol}" src="rpc.md"></iframe>
+            </div>
+        </div>
+    </div>
+
+    ${@import ../tpl/tpl_footer.html}
+</div>
+
+<script src="../../script/document_md.js"></script>
+<script src="../../script/base.js"></script>
+
+</body>
+</html>

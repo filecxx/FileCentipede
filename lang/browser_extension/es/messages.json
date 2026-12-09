@@ -1,4 +1,7 @@
 {
+  "app_description":{
+    "message": "Descarga archivos, vídeos, audios e imágenes de páginas web."
+  },
   "subtitles": {
     "message": "Subtítulos"
   },
@@ -874,5 +877,29 @@
   },
   "video_preview_performance_warning_": {
     "message": "<b>Advertencia de rendimiento:</b><br/>En entornos sin decodificación por hardware (por ejemplo, Linux + NVIDIA), reproducir varios vídeos de 1080p o superior simultáneamente puede agotar la memoria del sistema o de vídeo, provocando que esta extensión se bloquee o que el sistema se congele. Esta extensión ha sido optimizada ampliamente para mitigar estos problemas, pero la reproducción de vídeo sigue estando sujeta a los mecanismos de decodificación y gestión de recursos del propio navegador, por lo que no se pueden evitar por completo."
+  },
+  "webpage": {
+    "message": "Página web"
+  },
+  "context_menu": {
+    "message": "Menú contextual"
+  },
+  "default_behavior": {
+    "message": "Comportamiento predeterminado"
+  },
+  "current_download_manager": {
+    "message": "Gestor de descargas actual"
+  },
+  "webpage_context_menu_tips_": {
+    "message": "<b>Comportamiento predeterminado</b>: <br/>Las descargas se envían al gestor de descargas seleccionado actualmente. <br/>Si se selecciona el navegador, las descargas se envían al último gestor de descargas seleccionado.<br/><br/> <b>Gestor de descargas actual</b>:<br/> Las descargas se envían siempre al gestor de descargas seleccionado actualmente, incluido el navegador.<br/><br/><b>Desactivar</b>:<br/> Esta opción ya no aparece en el menú contextual de la página web."
+  },
+  "unset": {
+    "message": "Sin establecer"
+  },
+  "always": {
+    "message": "Siempre"
+  },
+  "auto": {
+    "message": "Automático"
   }
 }

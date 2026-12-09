@@ -79,6 +79,15 @@
 }
 
 
+
+code{
+    display: inline;
+}
+
+pre > code{
+    display: block;
+}
+
 .markdown_view ul,
 .markdown_view ol {
     margin: 0 0 12px;

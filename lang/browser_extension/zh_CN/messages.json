@@ -1,4 +1,7 @@
 {
+  "app_description":{
+    "message": "从网页下载文件、视频、音频和图片。"
+  },
   "allow_external_messages_text_": {
     "message": "允许外部脚本给本扩展发送消息."
   },
@@ -874,5 +877,29 @@
   },
   "video_preview_performance_warning_": {
     "message": "<b>性能警告：</b><br/>在没有硬件解码的环境下（如 Linux + NVIDIA），同时播放多个 1080p 以上的视频可能导致内存或显存耗尽，造成此扩展程序崩溃或系统死机。此扩展程序对此做了大量的优化以缓解这些问题，但视频播放仍受浏览器自身的解码和资源管理机制限制，无法完全避免。"
+  },
+  "webpage": {
+    "message": "网页"
+  },
+  "default_behavior": {
+    "message": "默认行为"
+  },
+  "current_download_manager": {
+    "message": "当前下载管理器"
+  },
+  "webpage_context_menu_tips_": {
+    "message": "<b>默认行为</b>: <br/>下载将发送到当前选择的下载管理器。 <br/>如果选择的是浏览器，下载将发送到上一次选择的下载管理器。<br/><br/> <b>当前下载管理器</b>:<br/> 下载始终发送到当前选择的下载管理器，包括浏览器。<br/><br/><b>禁用</b>:<br/> 此选项将不再显示在网页右键菜单中。"
+  },
+  "context_menu": {
+    "message": "上下文菜单"
+  },
+  "unset": {
+    "message": "取消设置"
+  },
+  "always": {
+    "message": "总是"
+  },
+  "auto": {
+    "message": "自动"
   }
 }

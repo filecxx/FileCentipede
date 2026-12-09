@@ -1,4 +1,7 @@
 {
+  "app_description":{
+    "message": "Dateien, Videos, Audios und Bilder von Webseiten herunterladen."
+  },
   "subtitles": {
     "message": "Untertitel"
   },
@@ -874,5 +877,29 @@
   },
   "video_preview_performance_warning_": {
     "message": "<b>Leistungshinweis:</b><br/>In Umgebungen ohne Hardware-Decodierung (z. B. Linux + NVIDIA) kann die gleichzeitige Wiedergabe mehrerer Videos mit 1080p oder höher den Arbeitsspeicher oder Videospeicher erschöpfen. Dadurch kann die Erweiterung abstürzen oder das System einfrieren. Die Erweiterung wurde umfassend optimiert, um diese Probleme zu reduzieren. Die Videowiedergabe unterliegt jedoch weiterhin den Decodierungs- und Ressourcenverwaltungsmechanismen des Browsers, sodass sich solche Probleme nicht vollständig vermeiden lassen."
+  },
+  "webpage": {
+    "message": "Webseite"
+  },
+  "context_menu": {
+    "message": "Kontextmenü"
+  },
+  "default_behavior": {
+    "message": "Standardverhalten"
+  },
+  "current_download_manager": {
+    "message": "Aktueller Download-Manager"
+  },
+  "webpage_context_menu_tips_": {
+    "message": "<b>Standardverhalten</b>: <br/>Downloads werden an den aktuell ausgewählten Download-Manager gesendet. <br/>Wenn der Browser ausgewählt ist, werden Downloads an den zuletzt ausgewählten Download-Manager gesendet.<br/><br/> <b>Aktueller Download-Manager</b>:<br/> Downloads werden immer an den aktuell ausgewählten Download-Manager gesendet, einschließlich des Browsers.<br/><br/><b>Deaktivieren</b>:<br/> Diese Option wird nicht mehr im Kontextmenü der Webseite angezeigt."
+  },
+  "unset": {
+    "message": "Nicht festgelegt"
+  },
+  "always": {
+    "message": "Immer"
+  },
+  "auto": {
+    "message": "Automatisch"
   }
 }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    ${@import tpl/tpl_htmlmeta.html}
+    <title>${API} - ${software_name_}</title>
+    <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon" />
+    <link rel="icon" href="../favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="../style/base.css?v=2">
+    <link rel="stylesheet" href="../style/markdown.css?v=1">
+    <style>
+        li{
+            font-size: 16px;
+            padding: 4px 8px 4px 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="central">
+    ${@import tpl/tpl_nav_root.html}
+    ${@import tpl/tpl_header.html}
+
+    <div class="body">
+        <div class="section">
+            <h2>API</h2>
+        </div>
+        <div class="section">
+            <ul>
+                <li>
+                    <a href="api/filecxx_rpc_js.html">filecxx_rpc.js</a>
+                </li>
+                <li>
+                    <a href="api/rpc.html">RPC</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    ${@import tpl/tpl_footer.html}
+</div>
+
+<script src="../script/base.js"></script>
+${@import tpl/tpl_analysis.html}
+</body>
+</html>

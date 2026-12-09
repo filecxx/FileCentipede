@@ -1,0 +1,23 @@
+# RPC - 删除BT中的某个tracker
+
+从BT任务中删除某个tracker
+
+---
+### 消息类型: task_tracker_remove
+
+
+| 名称   | 值类型  | 描述  |
+|--- |--- |--- |
+|id |int64 | 任务id|
+|type |uint8 | 任务类型 |
+|url |string | 要删除的url |
+
+发送:
+```json
+{
+  "@": "task_tracker_remove",
+  "type": 0,
+  "id": 1,
+  "url": "http://xxxxxxxxx/1.txt"
+}
+```

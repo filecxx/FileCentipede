@@ -1,4 +1,7 @@
 {
+  "app_description":{
+    "message": "Téléchargez des fichiers, vidéos, audios et images depuis les pages web."
+  },
   "subtitles": {
     "message": "Sous-titres"
   },
@@ -48,7 +51,7 @@
     "message": "Hauteur de la fenêtre"
   },
   "magnets": {
-    "message": "Magnets"
+    "message": "Liens magnet"
   },
   "window_width": {
     "message": "Largeur de la fenêtre"
@@ -874,5 +877,29 @@
   },
   "video_preview_performance_warning_": {
     "message": "<b>Avertissement de performance :</b><br/>Dans les environnements sans décodage matériel (par exemple Linux + NVIDIA), lire simultanément plusieurs vidéos en 1080p ou plus peut épuiser la mémoire système ou la mémoire vidéo, provoquant le plantage de cette extension ou le blocage du système. Cette extension a fait l'objet d'optimisations importantes pour atténuer ces problèmes, mais la lecture vidéo reste soumise aux mécanismes de décodage et de gestion des ressources du navigateur, ce qui rend leur évitement total impossible."
+  },
+  "webpage": {
+    "message": "Page web"
+  },
+  "context_menu": {
+    "message": "Menu contextuel"
+  },
+  "default_behavior": {
+    "message": "Comportement par défaut"
+  },
+  "current_download_manager": {
+    "message": "Gestionnaire de téléchargement actuel"
+  },
+  "webpage_context_menu_tips_": {
+    "message": "<b>Comportement par défaut</b>: <br/>Les téléchargements sont envoyés au gestionnaire de téléchargement actuellement sélectionné. <br/>Si le navigateur est sélectionné, les téléchargements sont envoyés au dernier gestionnaire de téléchargement sélectionné.<br/><br/> <b>Gestionnaire de téléchargement actuel</b>:<br/> Les téléchargements sont toujours envoyés au gestionnaire de téléchargement actuellement sélectionné, y compris le navigateur.<br/><br/><b>Désactiver</b>:<br/> Cette option n'apparaît plus dans le menu contextuel de la page web."
+  },
+  "unset": {
+    "message": "Non défini"
+  },
+  "always": {
+    "message": "Toujours"
+  },
+  "auto": {
+    "message": "Auto"
   }
 }
