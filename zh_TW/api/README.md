@@ -21,7 +21,7 @@ The wrapper documentation includes examples for HTTP downloads, stream downloads
 The following example adds a download task with a URL and a website Cookie:
 
 ```html
-<script src="filecxx_rpc.js"></script>
+<script src="https://filecxx.com/script/filecxx_rpc.js"></script>
 <script>
 // Configure the FileCentipede backend.
 filecxx_rpc.config.host = "127.0.0.1";

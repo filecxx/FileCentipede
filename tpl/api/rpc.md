@@ -543,6 +543,7 @@ Triggered when the seeding limit conditions are met.
 | Hash_Fails | 8 | Number of times the hash of a data block sent by the peer failed; used to judge whether the client is malicious |
 | Client_Name | 9 | Client name (the client fingerprint and the name can both be forged) |
 | Port | 10 | Port number |
+| Ratio | 11 | Upload/Download ratio, std::min<float>(std::max<float>(total_upload / total_download,0),9999)|
 
 ### Anti-Leech Rule Operator Type
 | Name | Value | Description |

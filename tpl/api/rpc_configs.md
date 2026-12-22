@@ -127,7 +127,7 @@ Network settings.
 | `torrent_port` | `uint16` | Port of the torrent engine, default is 0 (random port) |
 | `torrent_enable_proxy` | `bool` | Whether torrent uses the proxy (for trackers, etc.; not applicable to peers) |
 | `enable_DHT` | `bool` | Enable DHT |
-| `enable_LSP` | `bool` | Enable LSP |
+| `enable_LSD` | `bool` | Enable LSD |
 | `enable_upnp` | `bool` | Enable upnp (router port mapping) |
 | `enable_natpmp` | `bool` | Enable natpmp (router port mapping) |
 | `default_torrent_DHT_nodes` | `string` | Default torrent DHT node list, used to initialize DHT. One node per line, separated by the newline character `\n` |

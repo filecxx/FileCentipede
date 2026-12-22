@@ -132,11 +132,12 @@ Std.ui("Window").opts({
             cursor:"wait",
             opacity:0
         });
+
         let dialog = Std.ui("Window",{
             title:src,
             renderTo:"body",
-            width:700,
-            height:500,
+            width:Math.min(700, Std.dom(window).width()),
+            height:Math.min(500, Std.dom(window).height()),
             acceptEsc:true,
             maximizable:true,
             titleMenu:false,
@@ -150,16 +151,15 @@ Std.ui("Window").opts({
         })
     }
 
-    var iframes = document.getElementsByTagName("iframe");
+    var entries = document.getElementsByClassName("document_entry");
 
-    for(var i=iframes.length-1;i>=0;i--)
+    for(var i=entries.length-1;i>=0;i--)
     {
-        var iframe = iframes[i];
-        var title  = iframe.getAttribute("title");
-        var src    = iframe.getAttribute("src");
+        var entry = entries[i];
+        var title = entry.getAttribute("title");
+        var src   = entry.getAttribute("href");
 
-        create_markdown_view(i,iframe.parentNode,title,src);
-        //iframe.parentNode.removeChild(iframe);
+        create_markdown_view(i,entry.parentNode,title,src);
     }
 
     Std.dom(document).on("click","a",function(e){
