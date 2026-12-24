@@ -20,16 +20,21 @@ No AI, no claims of 10x faster downloads, and no attempt to be the center of att
 
 Just a tool for solving practical problems.
 
+
 ---
 
 **Website:** [http://filecxx.com](http://filecxx.com)
 
 **Dashboard:** [https://w.filecxx.com](https://w.filecxx.com)
 
-**Devlog:** [https://dev.to/filecxx](https://dev.to/filecxx)
-
 ---
 
+
+**WebUI:** [https://github.com/filecxx/FileCentipede_WebUI](https://github.com/filecxx/FileCentipede_WebUI)
+
+**API:** [https://github.com/filecxx/FileCentipede-API](https://github.com/filecxx/FileCentipede-API)
+
+---
 ## Screenshots
 
 ### Main Application and File Manager
@@ -242,6 +247,11 @@ The following list highlights the major features introduced in each version. Bas
 - Automatic video and audio merging
 - Gloryhole
 - WebTorrent support
+
+### 2.91
+- IP Filter
+- WebDAV Server
+- WebUI
 
 ---
 

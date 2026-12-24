@@ -316,4 +316,6 @@ feature_52=Operating System proxy setting
 documentation=Documentation
 save=Save
 feature_62=IP filter
+feature_63=WebDAV server
+feature_64=WebUI
 devlog=DevLog

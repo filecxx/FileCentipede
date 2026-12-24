@@ -33,7 +33,7 @@
     <Zip_Postal_Code></Zip_Postal_Code>
     <Address_1>123123123</Address_1>
     <Address_2></Address_2>
-    <Company_WebSite_URL>http://filecxx.com</Company_WebSite_URL>
+    <Company_WebSite_URL>https://filecxx.com</Company_WebSite_URL>
     <Contact_Info>
       <Contact_First_Name>file</Contact_First_Name>
       <Contact_Last_Name>centipede</Contact_Last_Name>
@@ -59,10 +59,10 @@
   <Program_Info>
     <AppID>app-0100aa3d7a5e</AppID>
     <Program_Name>FileCentipede</Program_Name>
-    <Program_Version>2.9</Program_Version>
-    <Program_Release_Month>2</Program_Release_Month>
-    <Program_Release_Day>6</Program_Release_Day>
-    <Program_Release_Year>2023</Program_Release_Year>
+    <Program_Version>2.91</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>24</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>0</Program_Cost_Dollars>
     <Program_Type>Freeware</Program_Type>
     <Program_Category_Class>Network &amp; Internet::Download Managers</Program_Category_Class>
@@ -78,9 +78,9 @@
     <Limitations></Limitations>
     <Awards></Awards>
     <File_Info>
-      <File_Size_Bytes>27594745</File_Size_Bytes>
-      <File_Size_K>26947</File_Size_K>
-      <File_Size_MB>26.3</File_Size_MB>
+      <File_Size_Bytes>30083223</File_Size_Bytes>
+      <File_Size_K>29378</File_Size_K>
+      <File_Size_MB>28.7</File_Size_MB>
     </File_Info>
     <Expire_Info>
       <Has_Expire_Info>N</Has_Expire_Info>
@@ -97,15 +97,15 @@
   </Program_Info>
   <Web_Info>
     <Application_URLs>
-      <Application_Info_URL>http://www.filecxx.com/</Application_Info_URL>
+      <Application_Info_URL>https://www.filecxx.com/</Application_Info_URL>
       <Application_Order_URL></Application_Order_URL>
-      <Application_Screenshot_URL>http://www.filecxx.com/images/screenshot_software.png</Application_Screenshot_URL>
-      <Application_Icon_URL>http://filecxx.com/style/images/logo_128.png</Application_Icon_URL>
-      <Application_XML_File_URL>http://filecxx.com/release/FileCentipede_pad.xml</Application_XML_File_URL>
+      <Application_Screenshot_URL>https://www.filecxx.com/images/screenshot_software.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://filecxx.com/style/images/logo_128.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://filecxx.com/release/FileCentipede_pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
       <Primary_Download_URL>https://github.com/filecxx/FileCentipede/raw/main/release/filecxx_latest_win_x64.zip</Primary_Download_URL>
-      <Secondary_Download_URL>http://www.filecxx.com/release/filecxx_latest_win_x64.zip</Secondary_Download_URL>
+      <Secondary_Download_URL>https://www.filecxx.com/release/filecxx_latest_win_x64.zip</Secondary_Download_URL>
       <Additional_Download_URL_1></Additional_Download_URL_1>
       <Additional_Download_URL_2></Additional_Download_URL_2>
     </Download_URLs>
@@ -175,7 +175,9 @@ HTTP Mirrors/CDN setting
 Auto merge video + audio
 Gloryhole
 WebTorrent support
-
+IP filter
+WebDAV server
+WebUI
       </Char_Desc_2000>
     </English>
   </Program_Descriptions>

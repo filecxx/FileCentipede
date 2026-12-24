@@ -29,6 +29,88 @@
         </div>
 
         <div class="section">
+            <h2>2.91 (uptime: 2026.12.24)</h2>
+
+
+            <div class="release">
+                <h3>Bug Fixes &amp; Compatibility</h3>
+                <ul>
+                    <li>Fixed all known bugs reported since version 2.9.</li>
+                    <li>Reduced the minimum glibc requirement for Linux from 2.38 to 2.28, significantly improving compatibility with older Linux distributions.</li>
+                </ul>
+
+                <h3>Installation &amp; Configuration</h3>
+                <ul>
+                    <li>Added support for customizing the user data directory during installation.
+                        <ul>
+                            <li>If the installation is skipped, the default behavior remains unchanged: user data is stored in the installation directory.</li>
+                            <li>For command-line installations, the <b>userdata_dir</b> parameter can be used to specify a custom location. If omitted, the installation directory is used.</li>
+                            <li>Installation information is saved to <b>lib/install_xxx.conf</b>.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Browser Extension</h3>
+                <ul>
+                    <li>Updated the browser extension to <strong>2.990.1</strong>.</li>
+                </ul>
+
+                <h3>BitTorrent Improvements</h3>
+                <ul>
+                    <li>Introduced a new anti-leeching configuration system with more flexible controls:
+                        <ul>
+                            <li>Public Torrent</li>
+                            <li>Private Torrent</li>
+                            <li>Risk Control</li>
+                            <li>Custom Rules</li>
+                        </ul>
+                    </li>
+                    <li><strong>Note:</strong> BitTorrent client names and fingerprints can be spoofed, while residential IP addresses are often dynamic and easily changed. Meanwhile, peer behavior and blocking strategies continue to evolve. IP blocking should therefore be treated as a temporary measure rather than a primary solution. The priority is to minimize potential losses through more effective control policies.</li>
+                    <li>Added <strong>IP Filter</strong>, accessible via <b>Menu -> View -> IP Filter</b>.</li>
+                </ul>
+
+                <h3>WebDAV Server</h3>
+                <ul>
+                    <li>Added a built-in WebDAV server.</li>
+                    <li>Supports multiple users with configurable access permissions.</li>
+                    <li>Available under <b>Settings -> Service -> WebDAV Server</b>.</li>
+                </ul>
+
+                <h3>RPC API</h3>
+                <ul>
+                    <li>Added RPC API support, exposing the application's HTTP, WebSocket, and filec communication interfaces.</li>
+                    <li>Provides the complete set of interfaces used by the native FileCentipede client.</li>
+                    <li>Allows developers to build custom clients or integrate FileCentipede with other applications.</li>
+                    <li>Remote access must be enabled under <b>Settings -> Service</b>.</li>
+                    <li>RPC API access is not restricted by the software license.</li>
+                    <li><strong>Documentation:</strong> <a href="https://filecxx.com/en_US/api.html">RPC API Documentation</a></li>
+                </ul>
+
+                <h3>WebUI</h3>
+                <ul>
+                    <li>Introduced a WebUI for remote and browser-based interaction with FileCentipede.</li>
+                    <li>This was not originally part of the development roadmap. WebUI development had actually been abandoned previously. Its emergence was largely a byproduct of two experimental efforts: testing the completeness and usability of the RPC API, and prototyping an experimental C++ UI library using JavaScript.</li>
+                    <li><strong>Online version:</strong> <a href="http://webui.filecxx.com/">http://webui.filecxx.com/</a></li>
+                    <li><strong>Local version:</strong> Download the WebUI source code, extract it into the <b>www</b> directory, and access it through the built-in FileCentipede web server.</li>
+                </ul>
+
+                <h3>Other Improvements</h3>
+                <ul>
+                    <li>Various additional optimizations, refinements, and minor features are not individually listed.</li>
+                </ul>
+
+                <h3>Release Notes</h3>
+                <ul>
+                    <li>Unless critical bugs require immediate attention, no further minor releases are currently planned in the near future.</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="section">
             <h2>2.9 (uptime: 2026.10.21)</h2>
 
             <div>
