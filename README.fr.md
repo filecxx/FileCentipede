@@ -12,13 +12,13 @@
 
 # File Centipede
 
-Gestionnaire de téléchargements polyvalent, gestionnaire de fichiers réseau et serveur de fichiers.
+Un gestionnaire de téléchargements polyvalent, un gestionnaire de fichiers réseau et un serveur de fichiers.
 
-Conçu pour rendre les transferts de fichiers plus efficaces.
+Conçu pour améliorer l’efficacité des transferts de fichiers.
 
-Sans IA, sans prétention de téléchargements dix fois plus rapides et sans chercher à devenir le centre d’attention sur votre ordinateur.
+Sans IA, sans prétendre accélérer les téléchargements par dix et sans chercher à attirer toute l’attention sur votre ordinateur.
 
-Simplement un outil destiné à résoudre des problèmes pratiques.
+Simplement un outil pour résoudre des problèmes pratiques.
 
 
 ---

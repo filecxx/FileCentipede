@@ -12,13 +12,12 @@
 
 # File Centipede
 
-Genel amaçlı bir indirme yöneticisi, ağ dosya yöneticisi ve dosya sunucusudur.
+Genel amaçlı bir indirme yöneticisi, ağ dosya yöneticisi ve dosya sunucusu.
 
-Dosya aktarımlarını daha verimli hâle getirmeye odaklanır.
+Dosya aktarımlarını daha verimli hâle getirmeye odaklıdır.
 
-Yapay zekâ yok, indirmelerin 10 kat hızlı olduğuna dair iddia yok ve bilgisayarınızda ilgi odağı olma amacı yok.
-
-Sadece pratik sorunları çözmeye yönelik bir araç.
+Yapay zekâ yok, indirmelerin 10 kat daha hızlı olduğu iddiası yok ve bilgisayarınızda ilgi odağı olmaya çalışmıyor.
+Yalnızca pratik sorunları çözmeye yarayan bir araç.
 
 
 ---

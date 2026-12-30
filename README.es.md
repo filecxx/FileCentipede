@@ -14,11 +14,11 @@
 
 # File Centipede
 
-Un gestor de descargas de uso general, gestor de archivos de red y servidor de archivos.
+Un gestor de descargas de propósito general, gestor de archivos en red y servidor de archivos.
 
-Diseñado para hacer que las transferencias de archivos sean más eficientes.
+Enfocado en hacer más eficientes las transferencias de archivos.
 
-Sin IA, sin afirmaciones de descargas 10 veces más rápidas y sin intentar ser el centro de atención en tu ordenador.
+Sin IA, sin prometer descargas 10 veces más rápidas y sin intentar acaparar la atención en tu ordenador.
 
 Solo una herramienta para resolver problemas prácticos.
 

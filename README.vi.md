@@ -12,12 +12,11 @@
 
 # File Centipede
 
-Trình quản lý tải xuống đa năng, trình quản lý tệp mạng và máy chủ tệp.
+Trình quản lý tải xuống đa năng, trình quản lý tệp qua mạng và máy chủ tệp.
 
-Tập trung làm cho việc truyền tệp hiệu quả hơn.
+Hướng đến việc giúp truyền tệp hiệu quả hơn.
 
-Không dùng AI, không tuyên bố tải xuống nhanh hơn 10 lần và không cố trở thành tâm điểm trên máy tính của bạn.
-
+Không có AI, không tuyên bố tốc độ tải xuống nhanh gấp 10 lần và không cố thu hút mọi sự chú ý trên máy tính của bạn.
 Chỉ là một công cụ để giải quyết các vấn đề thực tế.
 
 

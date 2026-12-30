@@ -14,11 +14,11 @@
 
 # File Centipede
 
-Un gestore di download universale, un gestore di file di rete e un server di file.
+Un gestore di download generico, un gestore di file di rete e un server di file.
 
-Progettato per rendere i trasferimenti di file più efficienti.
+Pensato per rendere più efficienti i trasferimenti di file.
 
-Nessuna IA, nessuna pretesa di download 10 volte più veloci e nessun tentativo di attirare l'attenzione sul tuo computer.
+Niente IA, nessuna promessa di download 10 volte più veloci e nessun tentativo di essere al centro dell'attenzione sul tuo computer.
 
 Solo uno strumento per risolvere problemi pratici.
 

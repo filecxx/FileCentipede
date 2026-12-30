@@ -12,13 +12,12 @@
 
 # File Centipede
 
-Een algemene downloadmanager, netwerkbestandsbeheerder en fileserver.
+Een downloadmanager voor algemeen gebruik, netwerkbestandsbeheerder en bestandsserver.
 
-Richt zich op het efficiënter maken van bestandsoverdrachten.
+Gericht op efficiëntere bestandsoverdrachten.
 
-Geen AI, geen claims dat downloads 10 keer sneller zijn en geen poging om het middelpunt van uw computer te zijn.
-
-Gewoon een hulpmiddel voor het oplossen van praktische problemen.
+Geen AI, geen beweringen dat downloads 10 keer sneller zijn en geen poging om op uw computer in het middelpunt van de belangstelling te staan.
+Gewoon een hulpmiddel om praktische problemen op te lossen.
 
 
 ---

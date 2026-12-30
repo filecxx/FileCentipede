@@ -14,11 +14,11 @@
 
 Pengelola unduhan serbaguna, pengelola berkas jaringan, dan server berkas.
 
-Berfokus pada pembuatan transfer berkas agar lebih efisien.
+Berfokus pada peningkatan efisiensi transfer berkas.
 
-Tanpa AI, tanpa klaim unduhan sepuluh kali lebih cepat, dan tanpa berusaha menjadi pusat perhatian di komputer Anda.
+Tanpa AI, tanpa klaim bahwa unduhan 10 kali lebih cepat, dan tanpa berusaha menjadi pusat perhatian di komputer Anda.
 
-Hanya sebuah alat untuk menyelesaikan masalah praktis.
+Hanya alat untuk menyelesaikan masalah praktis.
 
 
 ---

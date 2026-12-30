@@ -12,11 +12,11 @@
 
 # File Centipede
 
-Um gerenciador de downloads de uso geral, gerenciador de arquivos de rede e servidor de arquivos.
+Um gerenciador de downloads de uso geral, gerenciador de arquivos em rede e servidor de arquivos.
 
-Focado em tornar as transferências de arquivos mais eficientes.
+Voltado a tornar as transferências de arquivos mais eficientes.
 
-Sem IA, sem afirmações de downloads 10 vezes mais rápidos e sem tentar ser o centro das atenções no seu computador.
+Sem IA, sem promessas de downloads 10 vezes mais rápidos e sem tentar ser o centro das atenções no seu computador.
 
 Apenas uma ferramenta para resolver problemas práticos.
 

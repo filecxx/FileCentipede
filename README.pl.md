@@ -16,11 +16,10 @@
 
 Uniwersalny menedżer pobierania, sieciowy menedżer plików i serwer plików.
 
-Skupiony na zwiększeniu efektywności transferów plików.
+Skupia się na zwiększaniu wydajności przesyłania plików.
 
-Bez AI, bez zapewnień o dziesięciokrotnie szybszych pobieraniach i bez prób skupiania uwagi na tym programie.
-
-Po prostu narzędzie do rozwiązania praktycznych problemów.
+Bez AI, bez obietnic pobierania 10 razy szybciej i bez prób przyciągania całej uwagi na komputerze.
+Po prostu narzędzie do rozwiązywania praktycznych problemów.
 
 
 ---

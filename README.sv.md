@@ -14,12 +14,11 @@
 
 # File Centipede
 
-En allmän nedladdningshanterare, nätverksfilhanterare och filserver.
+En nedladdningshanterare för allmänt bruk, nätverksfilhanterare och filserver.
 
-Fokuserat på att göra filöverföringar effektivare.
+Med fokus på effektivare filöverföringar.
 
-Ingen AI, inga påståenden om 10 gånger snabbare nedladdningar och inget försök att vara centrum för uppmärksamheten på din dator.
-
+Ingen AI, inga påståenden om tio gånger snabbare nedladdningar och inga försök att stå i centrum på din dator.
 Bara ett verktyg för att lösa praktiska problem.
 
 

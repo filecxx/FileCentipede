@@ -14,11 +14,11 @@
 
 # File Centipede
 
-Ĝeneralcela elŝutilo, reta dosiermastrumilo kaj dosierservilo.
+Ĝeneralcela elŝut-administrilo, reta dosieradministrilo kaj dosierservilo.
 
-Celita por fari dosiertransigojn pli efikaj.
+Celanta pliefikigi dosiertransigojn.
 
-Neniu AI, neniuj asertoj pri dekoble pli rapidaj elŝutoj kaj neniu provo esti la centro de atento sur via komputilo.
+Sen AI, sen asertoj pri dekoble pli rapidaj elŝutoj kaj sen provo fariĝi la centro de atento ĉe via komputilo.
 
 Nur ilo por solvi praktikajn problemojn.
 

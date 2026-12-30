@@ -14,11 +14,11 @@
 
 Ein universeller Download-Manager, Netzwerk-Dateimanager und Dateiserver.
 
-Mit dem Ziel, Dateiübertragungen effizienter zu gestalten.
+Entwickelt, um Dateiübertragungen effizienter zu machen.
 
-Keine KI, keine Behauptungen über Downloads, die zehnmal schneller sind, und kein Versuch, auf Ihrem Computer im Mittelpunkt zu stehen.
+Keine KI, keine Behauptungen über zehnmal schnellere Downloads und kein Versuch, auf Ihrem Computer im Mittelpunkt der Aufmerksamkeit zu stehen.
 
-Nur ein Werkzeug zum Lösen praktischer Probleme.
+Einfach ein Werkzeug zur Lösung praktischer Probleme.
 
 
 ---
