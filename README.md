@@ -27,6 +27,11 @@ Just a tool for solving practical problems.
 
 **Dashboard:** [https://w.filecxx.com](https://w.filecxx.com)
 
+
+<a href="https://get.microsoft.com/installer/download/9p34kg3x1bh0?referrer=appbadge" target="_self" >
+	<img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200"/>
+</a>
+
 ---
 
 
