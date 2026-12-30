@@ -1,5 +1,7 @@
 [English](./README.md)
 
+**Translations:** [简体中文](./README.zh-CN.md) · [繁體中文](./README.zh-TW.md)
+
 ---
 
 ![Project overview](https://user-images.githubusercontent.com/100348948/165334090-0b1a6f28-554e-484b-9946-1ffef010fa78.png)
